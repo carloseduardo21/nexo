@@ -39,7 +39,7 @@ ironrdp-pdu = "0.11"
 ironrdp-core = "0.3"
 ironrdp-dvc = "0.10"
 ironrdp-svc = "0.10"
-ironrdp-displaycontrol = "0.10"
+ironrdp-displaycontrol = "0.11"
 ironrdp-input = "0.9"
 ironrdp-cliprdr = "0.9"
 ironrdp-egfx = { version = "0.5", features = ["openh264-bundled"] }
